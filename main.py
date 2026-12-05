@@ -8,6 +8,7 @@ if not TOKEN:
     raise SystemExit("Set the DISCORD_TOKEN environment variable first.")
 
 intents = discord.Intents.default()
+intents.message_content = True
 bot = commands.Bot(command_prefix="!", intents=intents)
 
 
